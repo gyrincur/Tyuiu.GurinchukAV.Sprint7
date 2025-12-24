@@ -186,8 +186,7 @@ namespace Tyuiu.GurinchukAV.Sprint7.WinForms
             if (p != null)
             {
                 LoadToInputs(p);
-                txtCode.Focus(); // фокус на поле кода
-                                 // Уберите MessageBox, если мешает, или оставьте
+                txtCode.Focus(); 
                 MessageBox.Show($"Найден: {p.Name}", "Успех", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
             else
